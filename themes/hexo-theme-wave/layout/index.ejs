@@ -40,6 +40,21 @@
     </li>
   </ul>
 
+  <% if (site.data.talks && site.data.talks.length) { %>
+    <h2 id="talks"><a href="#talks" class="headerlink" title="Recent talks"></a>Recent talks</h2>
+    <ul class="talks">
+      <% site.data.talks.forEach(talk => { %>
+        <li>
+          <strong><%= talk.title %></strong><% if (talk.format) { %> (<%= talk.format %>)<% } %> —
+          <% if (talk.event_url) { %><a href="<%= talk.event_url %>"><%= talk.event %></a><% } else { %><%= talk.event %><% } %><% if (talk.place) { %>, <%= talk.place %><% } %>, <%= talk.date %>
+          <% (talk.links || []).forEach(link => { %>
+            [<a href="<%= link.url %>"><%= link.name %></a>]
+          <% }) %>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+
 </article>
 
 <%- partial('_footer') %>

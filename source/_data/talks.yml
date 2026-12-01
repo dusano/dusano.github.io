@@ -1,0 +1,39 @@
+# Talks, newest first. Rendered at the bottom of the homepage (themes/hexo-theme-wave/layout/index.ejs).
+- title: AI Code Will Be Regenerated, Not Maintained
+  event: AI2Future 2026
+  event_url: https://ai2future.com/
+  place: Zagreb
+  date: October 2026
+- title: AI Code Will Be Regenerated, Not Maintained
+  event: How to Web Conference 2026
+  event_url: https://www.howtoweb.co/
+  place: Bucharest
+  date: October 2026
+  links:
+    - name: video
+      url: https://www.youtube.com/watch?v=r4ijxVanXfA
+- title: "From Frustrating to Fast: Spec-Driven Development of Integrations With Agentic Skills"
+  event: Infobip Shift 2026
+  event_url: https://shift.infobip.com/
+  place: Zadar
+  date: September 2026
+- title: State of AI in Southeast Europe
+  format: panel
+  event: Southeast Europe AI Summit
+  event_url: https://seeaisummit.org/
+  place: Novi Sad
+  date: May 2026
+- title: Fully Automated Spec-Driven Development
+  event: "*plain dev day 26"
+  date: February 2026
+  links:
+    - name: video
+      url: https://www.youtube.com/watch?v=PBQhHonpxzE
+    - name: transcript
+      url: https://blog.codeplain.ai/p/fully-automated-spec-driven-development
+- title: From Plain-Language Specs to Production Code
+  format: keynote
+  event: "Kiss the Future Meetup #2: From Specs to Systems"
+  event_url: https://www.sloai.org/events/kiss-the-future-meetup-2
+  place: Sarajevo
+  date: February 2026
